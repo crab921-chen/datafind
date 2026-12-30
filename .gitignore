@@ -1,0 +1,21 @@
+# Local datasets and packaged application exceed normal GitHub file limits.
+/train_transaction.csv
+/train_identity.csv
+/test_transaction.csv
+/test_identity.csv
+/sample_submission.csv
+数据挖掘实验平台.exe
+
+# Python and frontend build/runtime files.
+__pycache__/
+*.py[cod]
+__pycache__.zip
+.desktop-packages/
+build/
+frontend/node_modules/
+frontend/.npm-cache/
+frontend/dist/
+
+# Interactive runs are machine-specific and can be regenerated.
+artifacts/dashboard_runs/
+

@@ -1,0 +1,67 @@
+{
+  "rows": 590540,
+  "split_sizes": {
+    "train": 413378,
+    "validation": 88581,
+    "test": 88581
+  },
+  "candidate_rules": 114,
+  "selected_rules": 10,
+  "selection_uses": "training rows and labels only",
+  "limits": {
+    "max_rules": 20,
+    "min_marginal_count": 250,
+    "min_marginal_share": 0.1,
+    "min_marginal_lift": 1.5
+  },
+  "coverage": {
+    "train": {
+      "all": {
+        "covered": 230741,
+        "frauds": 11939,
+        "coverage": 0.5581840349510617,
+        "precision": 0.0517419964375642,
+        "fraud_recall": 0.8212271289035631
+      },
+      "selected": {
+        "covered": 116686,
+        "frauds": 9670,
+        "coverage": 0.28227433487026404,
+        "precision": 0.08287198121454159,
+        "fraud_recall": 0.6651533911129454
+      }
+    },
+    "validation": {
+      "all": {
+        "covered": 37527,
+        "frauds": 2306,
+        "coverage": 0.42364615436718933,
+        "precision": 0.06144908998854158,
+        "fraud_recall": 0.7580539119000658
+      },
+      "selected": {
+        "covered": 19901,
+        "frauds": 1875,
+        "coverage": 0.22466443142434608,
+        "precision": 0.09421637103663133,
+        "fraud_recall": 0.616370808678501
+      }
+    },
+    "test": {
+      "all": {
+        "covered": 39724,
+        "frauds": 2386,
+        "coverage": 0.4484483128436121,
+        "precision": 0.060064444668210655,
+        "fraud_recall": 0.7739215050275705
+      },
+      "selected": {
+        "covered": 21217,
+        "frauds": 1965,
+        "coverage": 0.23952089048441538,
+        "precision": 0.09261441297073102,
+        "fraud_recall": 0.6373662017515407
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "rows": 590540,
+  "split_sizes": {
+    "train": 413378,
+    "validation": 88581,
+    "test": 88581
+  },
+  "base_fraud_rate": {
+    "train": 0.03516878014795175,
+    "validation": 0.03434145019812375,
+    "test": 0.03480430340592226
+  },
+  "item_count": 42,
+  "frequent_itemsets": 4478,
+  "general_rules": 1759,
+  "constrained_fraud_rules": 114,
+  "apriori_seconds": 0.24684569999953965,
+  "eclat_seconds": 0.21918720000394387,
+  "algorithms_agree": true,
+  "min_support": 0.001,
+  "min_count": 414,
+  "min_confidence": 0.06,
+  "min_lift": 1.5,
+  "min_antecedent_count": 1000,
+  "max_itemset_length": 3,
+  "items": [
+    "ProductCD",
+    "card4",
+    "card6",
+    "M1",
+    "M4",
+    "DeviceType",
+    "has_identity",
+    "amount_band",
+    "hour_phase",
+    "payer_email_group"
+  ],
+  "selection_rule": "constraints and ranking use training split only"
+}

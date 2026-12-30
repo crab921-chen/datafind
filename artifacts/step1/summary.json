@@ -1,0 +1,27 @@
+{
+  "total_transactions": 590540,
+  "fraud_count": 20663,
+  "fraud_rate": 0.03499000914417313,
+  "identity_matches": 144233,
+  "identity_match_rate": 0.2442391709283029,
+  "raw_feature_count_including_identity_flag": 433,
+  "numeric_features": 402,
+  "categorical_features": 31,
+  "features_over_98pct_missing": 9,
+  "pairwise_correlation_scope": [
+    "TransactionDT",
+    "TransactionAmt",
+    "card1",
+    "addr1",
+    "dist1",
+    "C1",
+    "C14",
+    "D1",
+    "D4",
+    "V70",
+    "V258",
+    "id_01",
+    "id_02"
+  ],
+  "note": "Descriptive statistics on all labeled data; not used to fit or select models. Correlation is association, not causation."
+}

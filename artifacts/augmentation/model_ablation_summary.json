@@ -1,0 +1,24 @@
+{
+  "rows": 590540,
+  "split_sizes": {
+    "train": 413378,
+    "validation": 88581,
+    "test": 88581
+  },
+  "baseline_model": "history_deep_500",
+  "baseline_validation_pr_auc": 0.5776769138039729,
+  "baseline_test_pr_auc": 0.523461337858947,
+  "best_candidate": "rules_only",
+  "best_candidate_validation_pr_auc": 0.5809431580477433,
+  "selected_model": "rules_only",
+  "selected_test_pr_auc": 0.5194672177838406,
+  "test_source": "new_candidate_evaluation",
+  "selection_metric": "validation average precision",
+  "rule_selection": "training split only",
+  "feature_dependencies": [
+    "rule_feature_analysis.py",
+    "artifacts/augmentation/selected_rules.csv",
+    "artifacts/clustering/cluster_model.joblib",
+    "improve_model.py"
+  ]
+}

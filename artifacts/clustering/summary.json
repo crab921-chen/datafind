@@ -1,0 +1,33 @@
+{
+  "rows": 590540,
+  "split_sizes": {
+    "train": 413378,
+    "validation": 88581,
+    "test": 88581
+  },
+  "candidate_k": [
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "selected_k": 8,
+  "selection_metric": "silhouette on fixed unlabeled training sample; minimum 2% train cluster when feasible",
+  "silhouette_sample_size": 2500,
+  "random_state": 42,
+  "numeric_features": [
+    "log_amount",
+    "log_C1",
+    "D1",
+    "V70",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "categorical_features": [
+    "ProductCD",
+    "card6"
+  ],
+  "fraud_label_used_in_fitting_or_k_selection": false,
+  "note": "Cluster fraud rates are post-fit descriptions, not predictive test metrics."
+}
